@@ -1,0 +1,8 @@
+.DS_Store
+.venv/
+__pycache__/
+*.egg-info/
+models/
+out.wav
+.env
+.idea

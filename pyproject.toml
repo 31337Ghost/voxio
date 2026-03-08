@@ -1,0 +1,22 @@
+[project]
+name = "voxio"
+version = "0.1.0"
+description = "Minimal local OpenAI-compatible TTS service for macOS"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.116.0",
+  "uvicorn[standard]>=0.35.0",
+  "pydantic>=2.9.0",
+  "pydantic-settings>=2.6.0",
+  "httpx>=0.28.0",
+  "mlx-audio>=0.3.1",
+  "numpy>=2.0.0",
+  "soundfile>=0.12.1",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
